@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Información General</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: #FFFDF8;
+    font-family: Arial, sans-serif;
+    color: #344047;
+}
+
+
+.encabezado {
+    background: #264653;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.encabezado h1 {
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.encabezado p {
+    color: white;
+    margin-top: 10px;
+}
+
+
+.contenido {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.introduccion {
+    background: #F2E9D8;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.introduccion h2 {
+    color: #264653;
+}
+
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 6px solid #8AB0A0;
+    box-shadow: 0 3px 10px #d9ded9;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px #c4d5ce;
+}
+
+.tarjeta h2 {
+    color: #264653;
+    margin-top: 0;
+}
+
+.tarjeta p {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.boton {
+    display: inline-block;
+    background: #264653;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #D9825B;
+    transform: scale(1.03);
+}
+
+
+footer {
+    background: #264653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="encabezado">
+
+    <h1>INFORMACIÓN GENERAL</h1>
+
+    <p>Conoce más sobre nuestra institución</p>
+
+</div>
+
+<div class="contenido">
+
+    <div class="introduccion">
+
+        <h2>Unidad Educativa Fiscal Provincia de Bolívar</h2>
+
+        <p>
+            Conoce nuestra institución, su comunidad educativa,
+            los valores que promueve y algunos datos importantes
+            sobre su ubicación.
+        </p>
+
+    </div>
+
+    <div class="tarjetas">
+
+        <!-- SOBRE LA INSTITUCIÓN -->
+
+        <div class="tarjeta">
+
+            <h2>Sobre la institución</h2>
+
+            <p>
+                La Unidad Educativa Fiscal Provincia de Bolívar
+                forma parte de la comunidad educativa de Guayaquil.
+                En este espacio se presenta información institucional,
+                histórica y de interés para estudiantes, docentes,
+                representantes y visitantes.
+            </p>
+
+            <a class="boton"
+            href="https://probolcopa123-star.github.io/castro/Provincia_de_Bolivar.html"
+            target="_blank"
+            rel="noopener noreferrer">
+                Más información sobre la institución
+            </a>
+
+        </div>
+
+      
+        <div class="tarjeta">
+
+            <h2>Comunidad educativa</h2>
+
+            <p>
+                Está formada por estudiantes, docentes,
+                representantes y personal de la institución.
+                Todos contribuyen al desarrollo de las actividades
+                académicas y a la convivencia dentro del entorno escolar.
+            </p>
+
+        </div>
+
+        <!-- VALORES -->
+
+        <div class="tarjeta">
+
+            <h2>Valores</h2>
+
+            <p>
+                Se promueven el respeto, la responsabilidad,
+                el compañerismo y el esfuerzo como principios
+                fundamentales en la formación de los estudiantes
+                y en la convivencia de la comunidad educativa.
+            </p>
+
+        </div>
+
+        <!-- UBICACIÓN -->
+
+        <div class="tarjeta">
+
+            <h2>Ubicación y referencia</h2>
+
+            <p>
+                La institución está ubicada en Guayaquil,
+                provincia del Guayas, Ecuador.
+            </p>
+
+            <p>
+                <strong>Código AMIE:</strong> 09H01372
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+    Unidad Educativa Provincia de Bolívar © 2026
+</footer>
+
+</body>
+</html>
+

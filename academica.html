@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Área Académica</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: #FFFDF8;
+    font-family: Arial, sans-serif;
+    color: #344047;
+}
+
+
+.encabezado {
+    background: #264653;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.encabezado h1 {
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.encabezado p {
+    color: white;
+    margin-top: 10px;
+}
+
+
+.introduccion {
+    background: #F2E9D8;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.introduccion h2 {
+    color: #264653;
+}
+
+.introduccion p {
+    line-height: 1.8;
+}
+
+
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 6px solid #8AB0A0;
+    box-shadow: 0 3px 10px #d9ded9;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px #c4d5ce;
+}
+
+.tarjeta h2 {
+    color: #264653;
+    margin-top: 0;
+}
+
+.tarjeta p {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+
+
+.etiqueta {
+    display: inline-block;
+    background: #8AB0A0;
+    color: #264653;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.etiqueta-destacada {
+    background: #D9825B;
+    color: white;
+}
+
+footer {
+    background: #264653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+
+@media (max-width: 600px) {
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="encabezado">
+
+    <h1>ÁREA ACADÉMICA</h1>
+
+    <p>
+        Información relacionada con el aprendizaje
+        y la vida estudiantil.
+    </p>
+
+</div>
+
+<div class="introduccion">
+
+    <h2>Formación de los estudiantes</h2>
+
+    <p>
+        Esta sección reúne información académica, proyectos,
+        recursos y actividades que pueden apoyar el aprendizaje
+        durante el año escolar.
+    </p>
+
+</div>
+
+<div class="tarjetas">
+
+    <!-- MATERIAS -->
+
+    <div class="tarjeta">
+
+        <h2>Materias</h2>
+
+        <p>
+            Información de las asignaturas y contenidos
+            trabajados en clases, que permiten desarrollar
+            conocimientos y habilidades en diferentes áreas.
+        </p>
+
+        <span class="etiqueta">ACADÉMICO</span>
+
+    </div>
+
+
+    <div class="tarjeta">
+
+        <h2>Proyectos</h2>
+
+        <p>
+            Espacio para mostrar proyectos, exposiciones
+            y trabajos realizados por los estudiantes,
+            demostrando su creatividad y conocimientos.
+        </p>
+
+        <span class="etiqueta">ESTUDIANTIL</span>
+
+    </div>
+
+
+    <div class="tarjeta">
+
+        <h2>Horarios</h2>
+
+        <p>
+            Aquí se pueden publicar los horarios de clases,
+            jornadas académicas y actividades organizadas
+            durante el periodo escolar.
+        </p>
+
+        <span class="etiqueta">ORGANIZACIÓN</span>
+
+    </div>
+
+    <!-- RECURSOS DIGITALES -->
+
+    <div class="tarjeta">
+
+        <h2>Recursos digitales</h2>
+
+        <p>
+            Materiales educativos, videos y enlaces útiles
+            para complementar las actividades escolares
+            y facilitar el aprendizaje mediante herramientas digitales.
+        </p>
+
+        <span class="etiqueta">MULTIMEDIA</span>
+
+    </div>
+
+    <!-- DEPORTES -->
+
+    <div class="tarjeta">
+
+        <h2>Deportes</h2>
+
+        <p>
+            La tabulación mostró interés en contenido deportivo.
+            En este espacio pueden publicarse entrenamientos,
+            encuentros deportivos y resultados de las actividades.
+        </p>
+
+        <span class="etiqueta etiqueta-destacada">
+            60% SÍ
+        </span>
+
+    </div>
+
+    <!-- ACTIVIDADES -->
+
+    <div class="tarjeta">
+
+        <h2>Actividades</h2>
+
+        <p>
+            Espacio dedicado a actividades culturales,
+            académicas y de integración que fortalecen
+            la participación de toda la comunidad educativa.
+        </p>
+
+        <span class="etiqueta">CONTENIDO DESTACADO</span>
+
+    </div>
+
+</div>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+    Unidad Educativa Provincia de Bolívar © 2026
+</footer>
+
+</body>
+</html>

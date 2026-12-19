@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cartas Navideñas</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: #FFFDF8;
+    font-family: Arial, sans-serif;
+    color: #344047;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background: #264653;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.encabezado h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.encabezado p {
+    color: white;
+    line-height: 1.8;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.docente {
+    border: 2px solid #D9825B;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 25px auto 0;
+    max-width: 750px;
+}
+
+.docente h3 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+/* INTRODUCCIÓN */
+
+.introduccion {
+    text-align: center;
+    padding: 30px 20px;
+    background: #F2E9D8;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.introduccion h2 {
+    color: #264653;
+}
+
+.introduccion p {
+    line-height: 1.8;
+}
+
+.boton {
+    display: inline-block;
+    background: #264653;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin: 10px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background: #D9825B;
+    transform: scale(1.05);
+}
+
+/* SECCIONES */
+
+.seccion {
+    margin-top: 40px;
+    scroll-margin-top: 20px;
+}
+
+.titulo-seccion {
+    background: #264653;
+    color: white;
+    padding: 18px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 5px solid #8AB0A0;
+    letter-spacing: 1px;
+}
+
+/* GALERÍA */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #d9ded9;
+    text-align: center;
+    border: 1px solid #E5E5E5;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px #8AB0A0;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tarjeta h3 {
+    color: #264653;
+    margin: 15px 0 8px;
+}
+
+.tarjeta p {
+    margin: 7px 0;
+    line-height: 1.5;
+}
+
+.cargo {
+    color: #D9825B;
+    font-weight: bold;
+}
+
+.estudiante {
+    color: #264653;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.entrega {
+    display: inline-block;
+    background: #8AB0A0;
+    color: #264653;
+    padding: 8px 18px;
+    border-radius: 20px;
+    margin-top: 8px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: #264653;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    border-radius: 8px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO PRINCIPAL -->
+
+<div class="encabezado">
+
+    <h1>CARTAS NAVIDEÑAS</h1>
+
+    <p>
+        UNIDAD EDUCATIVA FISCAL "PROVINCIA DE BOLÍVAR"<br>
+        TERCERO DE BACHILLERATO<br>
+        INFORMÁTICA<br>
+        MATUTINA
+    </p>
+
+    <div class="docente">
+        <p>DOCENTE A CARGO DE LA ACTIVIDAD</p>
+        <h3>Ing. Xarla Flores</h3>
+    </div>
+
+</div>
+
+<div class="introduccion">
+
+    <h2>Una Navidad para compartir</h2>
+
+    <p>
+        La Navidad es una época especial para expresar nuestros
+        sentimientos, agradecer y compartir con las personas que
+        forman parte de nuestra comunidad educativa. Mediante estas
+        cartas queremos transmitir cariño, gratitud y buenos deseos
+        a nuestros docentes y colaboradores.
+    </p>
+
+    <a href="#terceroA" class="boton">
+        3RO A INFORMÁTICA
+    </a>
+
+    <a href="#terceroB" class="boton">
+        3RO B INFORMÁTICA
+    </a>
+
+</div>
+
+<div class="seccion" id="terceroA">
+
+    <h2 class="titulo-seccion">
+        TERCERO A INFORMÁTICA
+    </h2>
+
+    <div class="galeria">
+
+        <div class="tarjeta">
+            <img src="carta1.jpeg" alt="Entrega 1">
+            <h3>Dra. Mónica León Celi</h3>
+            <p class="cargo">Rectora</p>
+            <p class="estudiante">CEPEDA SCARLETT</p>
+            <span class="entrega">ENTREGA 1</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta2.jpeg" alt="Entrega 2">
+            <h3>Mgtr. Edith Vega</h3>
+            <p class="cargo">Vicerrectora</p>
+            <p class="estudiante">PISCO ANGELINE</p>
+            <span class="entrega">ENTREGA 2</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta3.jpeg" alt="Entrega 3">
+            <h3>Mgtr. Adriana Viteri</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">VALENCIA ELIAS</p>
+            <span class="entrega">ENTREGA 3</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta4.jpeg" alt="Entrega 4">
+            <h3>Mgtr. Mario Escalante</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">COLOMA KEYLA</p>
+            <span class="entrega">ENTREGA 4</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta5.jpeg" alt="Entrega 5">
+            <h3>Mgtr. Steven Tobar</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">VARGAS XIOMARA</p>
+            <span class="entrega">ENTREGA 5</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta6.jpeg" alt="Entrega 6">
+            <h3>Guardia de la institución</h3>
+            <p class="cargo">Guardia</p>
+            <p class="estudiante">CEPEDA SCARLETT</p>
+            <span class="entrega">ENTREGA 6</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta7.jpeg" alt="Entrega 7">
+            <h3>Guardia de la institución</h3>
+            <p class="cargo">Guardia</p>
+            <p class="estudiante">LEON HAZIEL</p>
+            <span class="entrega">ENTREGA 7</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta8.jpeg" alt="Entrega 8">
+            <h3>Lcda. Katy de la A</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">CAMPOS CELIA</p>
+            <span class="entrega">ENTREGA 8</span>
+        </div>
+
+    </div>
+</div>
+
+<div class="seccion" id="terceroB">
+
+    <h2 class="titulo-seccion">
+        TERCERO B INFORMÁTICA
+    </h2>
+
+    <div class="galeria">
+
+        <div class="tarjeta">
+            <img src="carta9.jpeg" alt="Entrega 9">
+            <h3>Mgtr. Javier Chávez</h3>
+            <p class="cargo">Inspector</p>
+            <p class="estudiante">CARRION MARCOS</p>
+            <span class="entrega">ENTREGA 9</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta10.jpeg" alt="Entrega 10">
+            <h3>Mgtr. Héctor Martínez</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">YUGSI JONATHAN</p>
+            <span class="entrega">ENTREGA 10</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta11.jpeg" alt="Entrega 11">
+            <h3>Lcda. Ángela Cayambe</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">VITERI MATHIUS</p>
+            <span class="entrega">ENTREGA 11</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta12.jpeg" alt="Entrega 12">
+            <h3>Ing. Jessica Ramos</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">TOURIZ MATHIAS</p>
+            <span class="entrega">ENTREGA 12</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta13.jpeg" alt="Entrega 13">
+            <h3>Lcda. Nelly Ruiz</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">Pinoargotti Natasha</p>
+            <span class="entrega">ENTREGA 13</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta14.jpeg" alt="Entrega 14">
+            <h3>Emily</h3>
+            <p class="cargo">DECE</p>
+            <p class="estudiante">MUQUINCHE LADY</p>
+            <span class="entrega">ENTREGA 14</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta15.jpeg" alt="Entrega 15">
+            <h3>Brenda</h3>
+            <p class="cargo">DECE</p>
+            <p class="estudiante">GARCES GENESIS</p>
+            <span class="entrega">ENTREGA 15</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta16.jpeg" alt="Entrega 16">
+            <h3>Guardia de la institución</h3>
+            <p class="cargo">Guardia</p>
+            <p class="estudiante">PLUAS LEONARDO</p>
+            <span class="entrega">ENTREGA 16</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta17.jpeg" alt="Entrega 17">
+            <h3>Mgtr. Gabriela Saá</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">VELIZ ASHLY</p>
+            <span class="entrega">ENTREGA 17</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta18.jpeg" alt="Entrega 18">
+            <h3>Mgtr. Kristell Sánchez</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">JIMENEZ MARIA</p>
+            <span class="entrega">ENTREGA 18</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta19.jpeg" alt="Entrega 19">
+            <h3>David</h3>
+            <p class="cargo">DECE</p>
+            <p class="estudiante">VANEGAS TYRA</p>
+            <span class="entrega">ENTREGA 19</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta20.jpeg" alt="Entrega 20">
+            <h3>Mgtr. Blanca Rosado</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">MACIAS JAHIR</p>
+            <span class="entrega">ENTREGA 20</span>
+        </div>
+       
+        <div class="tarjeta">
+            <img src="carta21.jpeg" alt="Entrega 21">
+            <h3>Lcdo. Manuel Villacís</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">BATALLAS JONATHAN</p>
+            <span class="entrega">ENTREGA 21</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta22.jpeg" alt="Entrega 22">
+            <h3>Mgtr. Viviana Barzallo</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">ORDOÑEZ MADELEINE</p>
+            <span class="entrega">ENTREGA 22</span>
+        </div>
+
+       <div class="tarjeta">
+            <img src="carta23.jpeg" alt="Entrega 23">
+            <h3>Ing. Xarla Flores</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">MUQUINCHE LADY</p>
+            <span class="entrega">ENTREGA 23</span>
+        </div>
+
+       <div class="tarjeta">
+            <img src="carta24.jpeg" alt="Entrega 24">
+            <h3>Mgtr. Diana Carranza</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">SANCHEZ ARIANNA</p>
+            <span class="entrega">ENTREGA 24</span>
+        </div>
+
+       <div class="tarjeta">
+            <img src="carta25.jpeg" alt="Entrega 25">
+            <h3>Mgtr. Adriana Naranjo</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">CAICEDO SUSAN</p>
+            <span class="entrega">ENTREGA 25</span>
+       </div>
+
+       <div class="tarjeta">
+            <img src="carta26.jpeg" alt="Entrega 26">
+            <h3>Mgtr. Lizeth Naranjo</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">ARMIJOS JUSTIN</p>
+            <span class="entrega">ENTREGA 26</span>
+        </div>
+ 
+       <div class="tarjeta">
+            <img src="carta27.jpeg" alt="Entrega 27">
+            <h3>Mgtr. Solange Rendón</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">TUMBACO VICTOR</p>
+            <span class="entrega">ENTREGA 27</span>
+        </div>
+
+       <div class="tarjeta">
+            <img src="carta28.jpeg" alt="Entrega 28">
+            <h3>Mgtr. Miguel Padilla</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">MARIÑO AISHA</p>
+            <span class="entrega">ENTREGA 28</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta29.jpeg" alt="Entrega 29">
+            <h3>Lcda. Sonia Romero</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">RODRIGUEZ DYLAN</p>
+            <span class="entrega">ENTREGA 29</span>
+        </div>
+
+        <div class="tarjeta">
+            <img src="carta30.jpeg" alt="Entrega 30">
+            <h3>Ing. José Luis Scotland</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">ROMERO FRANSHEKA</p>
+            <span class="entrega">ENTREGA 30</span>
+        </div>
+
+       <div class="tarjeta">
+            <img src="carta31.jpeg" alt="Entrega 31">
+            <h3>Lcda. Jarira Villafuerte</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">Muquinche Lady</p>
+            <span class="entrega">ENTREGA 31</span>
+        </div>
+
+       <div class="tarjeta">
+            <img src="carta32.jpeg" alt="Entrega 32">
+            <h3>Lcda. Leonor Arriaga</h3>
+            <p class="cargo">Docente</p>
+            <p class="estudiante">LARROSA DIDDIER</p>
+            <span class="entrega">ENTREGA 32</span>
+        </div>
+
+     
+    </div>
+</div>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+    Unidad Educativa Provincia de Bolívar © 2026
+</footer>
+
+</body>
+</html>
